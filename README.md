@@ -80,8 +80,8 @@ from the OpenClawCash dashboard ("Import Existing Wallet") or the OpenClawCash C
 
 ## Scope
 
-Core wallet management only. Not yet covered: swap, bridge, Escrow (formerly Get Paid) checkout, Polymarket, and YieldWolf
-Casino tools. Adding one follows the same pattern — a schema in `agentwalletapi/schemas.py`, a thin handler
+Core wallet management only. Not yet covered: swap, bridge, Escrow (formerly Get Paid) checkout and Polymarket
+tools. Adding one follows the same pattern — a schema in `agentwalletapi/schemas.py`, a thin handler
 in `agentwalletapi/tools.py`, and one `register_tool` line in `agentwalletapi/__init__.py`.
 
 ## License

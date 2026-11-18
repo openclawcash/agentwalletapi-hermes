@@ -4,7 +4,7 @@ Covers core wallet management (list, get, rename, create, transfer) — the
 same operations exposed by the OpenClawCash MCP server's wallet tool set,
 minus private-key import, which stays on the dashboard and CLI so a raw key
 never enters the model context. It is not full parity with all MCP server
-tools (swap, bridge, Escrow checkout, Polymarket, YieldWolf Casino): add
+tools (swap, bridge, Escrow checkout, Polymarket): add
 those the same way, one schema in schemas.py, one thin handler in tools.py,
 one register_tool call below.
 """
